@@ -5,6 +5,7 @@ public static void main(String[] args) {
     int b = 3;
     int c = 8*3-10/5;
     System.out.println(c);
+    System.out.println();
 // Highest precedence goes to * and /. They are then evaluated on the basis
 // of left to right associativity
 }
